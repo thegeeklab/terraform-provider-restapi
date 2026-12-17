@@ -5,7 +5,7 @@ GOLANGCI_LINT_PACKAGE_VERSION := v2.15.0
 # renovate: datasource=github-releases depName=goreleaser/goreleaser
 GORELEASER_PACKAGE_VERSION := v2.20.6
 # renovate: datasource=docker depName=docker.io/techknowlogick/xgo
-XGO_PACKAGE_VERSION := go-1.27.4
+XGO_PACKAGE_VERSION := go-1.27.5
 
 EXECUTABLE := terraform-provider-restapi
 
